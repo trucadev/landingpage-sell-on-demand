@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trucadão | Plano On-Demand</title>
+    
+    <meta property="og:title" content="Trucadão - Plano On-Demand para Concessionárias">
+    <meta property="og:description" content="Pague apenas quando tiver estoque. Mensalidade R$ 0,00 com pátio vazio!">
+    <meta property="og:image" content="https://www.trucadao.com.br/assets/images/logo.png"> 
+    <meta property="og:url" content="https://admin.trucadao.com.br/usuarios/sign_in">
+    <meta property="og:type" content="website">
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --orange-trucadao: #f37021;
+            --gray-admin: #333;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: #444;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--orange-trucadao);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .logo-box img { height: 40px; }
+
+        .hero {
+            background: linear-gradient(135deg, #2c3e50 0%, #000 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero h1 span { color: var(--orange-trucadao); }
+
+        .hero p {
+            font-size: clamp(1rem, 3vw, 1.3rem);
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .main-content {
+            margin-top: -50px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 15px 60px;
+        }
+
+        .card-on-demand {
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            width: 100%;
+            max-width: 500px;
+            padding: 30px;
+            text-align: center;
+            border-top: 8px solid var(--orange-trucadao);
+        }
+
+        .tag-exclusivo {
+            background: #e74c3c;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .price-area h2 {
+            font-size: clamp(3rem, 10vw, 4rem);
+            margin: 20px 0 0;
+            color: var(--gray-admin);
+        }
+
+        .price-area span {
+            font-size: 0.9rem;
+            display: block;
+            color: #888;
+            margin-bottom: 20px;
+        }
+
+        .features-list {
+            text-align: left;
+            margin: 20px 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .features-list li {
+            padding: 12px 0;
+            border-bottom: 1px dashed #eee;
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+
+        .features-list li:before {
+            content: "✓";
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Botão Ajustado Conforme Imagem */
+        .btn-ativar {
+            background-color: var(--orange-trucadao);
+            color: white;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            display: block;
+            text-transform: uppercase;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn-ativar:hover { background-color: #d35400; }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: 40px auto;
+            width: 100%;
+        }
+
+        .step-item {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+
+        .step-item h3 { color: var(--orange-trucadao); margin-top: 15px; }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #eee;
+            color: #777;
+            font-size: 0.8em;
+        }
+
+        /* Ajustes Mobile */
+        @media (max-width: 480px) {
+            header { justify-content: center; }
+            .hero { padding: 40px 15px 80px; }
+            .card-on-demand { padding: 20px; }
+            .btn-ativar { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-box">
+        <img src="https://www.trucadao.com.br/assets/images/logo.png" alt="Trucadão">
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Cansado de pagar por <span>pátio vazio?</span></h1>
+    <p>Conheça o <strong>Sell On-Demand</strong>. No Trucadão, concessionária só paga quando tem estoque seminovo para vender.</p>
+</section>
+
+<div class="main-content">
+    <div class="card-on-demand">
+        <span class="tag-exclusivo">Exclusivo Concessionárias</span>
+        <div class="price-area">
+            <h2>R$ 99,90</h2>
+            <span>POR MÊS DE USO ATIVO</span>
+        </div>
+        
+        <ul class="features-list">
+            <li><strong>Mensalidade Zero</strong>&nbsp;quando estiver sem estoque.</li>
+            <li><strong>Ativação Automática</strong>&nbsp;ao subir o 1º veículo.</li>
+            <li><strong>Exposição Nacional</strong>&nbsp;no maior portal de pesados.</li>
+            <li><strong>Leads Diretos</strong>&nbsp;no seu WhatsApp comercial.</li>
+            <li><strong>Sem Carência</strong>&nbsp;ou fidelidade.</li>
+        </ul>
+
+        <a href="https://admin.trucadao.com.br/usuarios/sign_in" class="btn-ativar">HABILITAR MINHA REVENDA</a>
+        
+        <p style="font-size: 0.8em; color: #999; margin-top: 15px;">*A cobrança só é gerada após o upload do primeiro anúncio.</p>
+    </div>
+
+    <div class="steps">
+        <div class="step-item">
+            <div style="font-size: 40px;">📄</div>
+            <h3>1. Cadastro Free</h3>
+            <p>Sua conta fica ativa e pronta. Você não paga nada para deixá-la aberta.</p>
+        </div>
+        <div class="step-item">
+            <div style="font-size: 40px;">🚚</div>
+            <h3>2. Ativação no Uso</h3>
+            <p>Entrou caminhão? Ao anunciar, o sistema identifica e ativa o mês por R$ 99,90.</p>
+        </div>
+        <div class="step-item">
+            <div style="font-size: 40px;">🤝</div>
+            <h3>3. Giro de Estoque</h3>
+            <p>Vendeu tudo? Não precisa cancelar. A cobrança para até você ter um novo produto.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 Trucadão - O Maior Portal de Classificados de Pesados do Brasil.
+</footer>
+
+</body>
+</html>
